@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- **Two advisories in the dependency tree are closed.** `cross-spawn` 7.0.6 (GHSA-ghv9-86vm-4v8m, critical, command
+  injection on Windows when a batch file is spawned) came in through the dev dependency `@modelcontextprotocol/client`.
+  `qs` 6.16.0 (GHSA-6pq8-jhm2-2vcw, moderate) came in through `googleapis-common`. The parents already allow the fixed
+  versions, so no override is needed. The lockfile now holds `cross-spawn` 7.1.2 and `qs` 6.17.1, and the client
+  minimum is `^2.4.0`. `cross-spawn` is not in the bundle. `qs` is in the bundle, so `plugin/bundle/index.mjs` is
+  rebuilt. `bun audit` reports no vulnerabilities.
+
 ### Changed
 
 - **The bundle build gives the same bundle on every machine, and CI checks it.** The package `debug` asks for the
