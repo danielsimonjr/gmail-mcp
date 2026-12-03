@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.2] - 2026-12-03
+
 ### Security
 
 - **Two advisories in the dependency tree are closed.** `cross-spawn` 7.0.6 (GHSA-ghv9-86vm-4v8m, critical, command

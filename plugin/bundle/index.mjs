@@ -901337,7 +901337,7 @@ ${origBody}`;
 };
 
 // src/index.ts
-var VERSION = true ? "0.5.1" : "0.0.0-dev";
+var VERSION = true ? "0.5.2" : "0.0.0-dev";
 function buildServer() {
   const server = new Server(
     { name: "Gmail-mcp", version: VERSION },
