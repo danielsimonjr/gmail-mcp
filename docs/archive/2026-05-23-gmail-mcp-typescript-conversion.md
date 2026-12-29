@@ -1,3 +1,5 @@
+> Archived 2026-12-28: completed (evidence: commits 9146d85…5bc55f1, release 0.2.0 in CHANGELOG 2026-05-24; stack later reworked by PR #41).
+
 # Gmail-mcp TypeScript Conversion Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
